@@ -8,8 +8,8 @@ import "./globals.css"
 import Navbar from "@/components/navbar"
 
 export const metadata: Metadata = {
-  title: "CloudSnap", // ✅ updated
-  description: "Upload and manage your images easily with CloudSnap", // ✅ updated
+  title: "Cloud Snap - Intelligent Image Gallery",
+  description: "Upload, organize, and browse photos intelligently with Cloud Snap",
 }
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} bg-black`}>
+      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} bg-[#070b12] text-white`}>
         <Suspense fallback={<div>Loading...</div>}>
           <Navbar />
           {children}

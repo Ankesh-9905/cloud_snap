@@ -13,15 +13,15 @@ export function ImageCard({
     <button
       type="button"
       onClick={onClick}
-      className="group relative overflow-hidden rounded-lg bg-white shadow transition hover:-translate-y-1 hover:shadow-blue-200"
+      className="group relative overflow-hidden rounded-xl border border-white/10 bg-[#0b0f19]/80 shadow backdrop-blur transition hover:-translate-y-0.5 hover:border-white/20"
     >
       <img
         src={src || "/placeholder.svg?height=192&width=320&query=placeholder%20image"}
         alt={alt}
-        className="h-48 w-full object-cover transition duration-200 group-hover:scale-105"
+        className="h-48 w-full object-cover transition duration-300 group-hover:scale-105"
         loading="lazy"
       />
-      <span className="pointer-events-none absolute inset-0 ring-0 ring-inset ring-teal-300/0 group-hover:ring-8 group-hover:ring-teal-300/30" />
+      <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
     </button>
   )
 }

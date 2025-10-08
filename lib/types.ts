@@ -1,8 +1,18 @@
-export type GalleryItem = {
+export type ImageMetadata = {
+  imageId: string
   key: string
+  thumbKey: string
+  size: number
+  lastModified: string
+}
+
+export type GalleryItem = {
+  imageId: string
+  key: string
+  thumbKey: string
+  size: number
+  lastModified: string
   url: string
-  size?: number
-  lastModified?: string
 }
 
 export type GalleryResponse = {
@@ -11,6 +21,19 @@ export type GalleryResponse = {
 }
 
 export type UploadResponse = {
+  imageId: string
   key: string
+  thumbKey: string
+  size: number
+  lastModified: string
   url: string
+}
+
+export type UploadRequest = {
+  file: File
+}
+
+export type ErrorResponse = {
+  error: string
+  details?: string
 }
